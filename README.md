@@ -1,4 +1,4 @@
-# PixelDot2D Core Framework Patch Notes History - 4.0+
+# PixelDot2D Core Framework Patch Notes History - 4.0
 
 Full Patch Note History for the PixelDot2D Core Framework, beginning with **Version 4.0**.
 
